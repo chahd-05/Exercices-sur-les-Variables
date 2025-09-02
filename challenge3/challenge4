@@ -1,0 +1,14 @@
+    #include <stdio.h>
+
+int main() {
+    float vitesse_kmh, vitesse_ms;
+
+    printf("Entrez la vitesse en km/h : ");
+    scanf("%f", &vitesse_kmh);
+
+    vitesse_ms = vitesse_kmh * 0.27778;
+
+    printf("%.2f km/h = %.2f m/s\n", vitesse_kmh, vitesse_ms);
+
+    return 0;
+}

@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main() {
+      float temperature;
+
+    printf("Entrez la temperature en °C : ");
+    scanf("%f", &temperature);
+
+
+    if (temperature < 1) {
+        printf("L'eau est a l'etat SOLIDE (glace).\n");
+    } 
+    else if (temperature >= 1 && temperature < 100) {
+        printf("L'eau est a l'etat LIQUIDE.\n");
+    } 
+    else {
+        printf("L'eau est a l'etat GAZEUX (vapeur).\n");
+    }
+    return 0;
+}
